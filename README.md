@@ -16,7 +16,7 @@ A desktop-based game inventory system built in Python using Tkinter to manage, t
 ## Group Members
 - Doyola, Roselle M.
 - Felisco, Mauren Pearl P.
-- Latoja. Kristian S
+- Latoja. Kristian S.
 - Manucay, Alexa Claire F.
 - Murillo, Kristina S.
 - Serrano, Joseph Inigo I.
